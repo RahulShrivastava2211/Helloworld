@@ -1,0 +1,5 @@
+applications:
+- name: helloworld
+  buildpack: staticfile_buildpack
+  memory: 64M
+  stack: cflinuxfs3

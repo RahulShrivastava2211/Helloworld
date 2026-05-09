@@ -3,3 +3,4 @@ applications:
   buildpack: staticfile_buildpack
   memory: 64M
   stack: cflinuxfs3
+  random-route: true
